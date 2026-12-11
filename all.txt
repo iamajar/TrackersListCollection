@@ -76,7 +76,7 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
-https://tr.burnabyhighstar.com:443/announce
+https://tr.abir.ga:443/announce
 
 https://tr.nyacat.pw:443/announce
 
@@ -136,9 +136,9 @@ udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
 
-udp://ipv4announce.sktorrent.eu:6969/announce
+udp://hidden.torrentonline.cc:42069/announce
 
-udp://ipv6.govt.hu:6969/announce
+udp://ipv4announce.sktorrent.eu:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
@@ -193,6 +193,8 @@ udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
+
+udp://tracker.23794.top:6969/announce
 
 udp://tracker.alt.cx:6969/announce
 
